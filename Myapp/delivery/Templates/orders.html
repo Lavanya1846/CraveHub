@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Summary | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'orders.css' %}">
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="order-wrapper">
+    <div class="order-card">
+
+        <div class="success-icon">✔</div>
+
+        <h1>Thank you, {{ username }}!</h1>
+        <p class="order-msg">
+            Your order has been placed successfully.
+        </p>
+        <div class="info-box">
+            🚚 Your food will be delivered shortly.  
+            Thank you for choosing <strong>CraveHub</strong>!
+        </div>
+
+        <div class="actions">
+            {% if cart_items %}
+                <a href="{% url 'customer_home' %}" class="btn primary">
+                    Browse More Restaurants
+                </a>
+            {% else %}
+                <a href="{% url 'customer_home' %}" class="btn secondary">
+                    Back to Home
+                </a>
+            {% endif %}
+        </div>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

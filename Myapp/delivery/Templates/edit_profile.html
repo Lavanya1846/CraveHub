@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Profile</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+<div class="edit-profile-page">
+    <div class="edit-profile-wrapper">
+
+        <div class="edit-profile-card">
+            <h2 class="edit-profile-title">Edit Profile</h2>
+
+            <form method="post">
+                {% csrf_token %}
+
+                <div class="edit-form-group">
+                    <label>Username</label>
+                    <div class="edit-readonly">{{ user.username }}</div>
+                </div>
+
+                <div class="edit-form-group">
+                    <label>Mobile</label>
+                    <input type="text" name="mobile" value="{{ user.mobile }}">
+                </div>
+
+                <div class="edit-form-group">
+                    <label>Address</label>
+                    <input type="text" name="address" value="{{ user.address }}">
+                </div>
+
+                <div class="edit-form-group">
+                    <label>Email</label>
+                    <div class="edit-readonly">{{ user.email }}</div>
+                </div>
+
+                <div class="edit-btn-group">
+                    <button type="submit" class="edit-save-btn">Save</button>
+                    <a href="{% url 'profile' %}" class="edit-cancel-btn">Cancel</a>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

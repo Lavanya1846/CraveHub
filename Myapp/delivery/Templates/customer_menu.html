@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ restaurant.name }} | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<section class="menu-header">
+
+    <div class="restaurant-header">
+    <img src="{{ restaurant.picture }}" alt="{{ restaurant.name }}" class="restaurant-logo">
+    <h3 class="restaurant-name">{{ restaurant.name }}</h3>
+</div>
+
+
+    <form method="get" class="menu-filters compact">
+
+    <input
+        type="text"
+        name="search"
+        placeholder="Search menu items..."
+        value="{{ request.GET.search }}"
+    >
+
+    <div class="filter-options">
+        <label><input type="radio" name="veg" value="veg"> Veg</label>
+        <label><input type="radio" name="veg" value="nonveg"> Non-Veg</label>
+        <label><input type="radio" name="veg" value="" checked> All</label>
+    </div>
+
+    <div class="filter-actions">
+        <select name="sort">
+            <option value="">Sort by price</option>
+            <option value="low">Low → High</option>
+            <option value="high">High → Low</option>
+        </select>
+
+        <button type="submit">Apply</button>
+    </div>
+
+</form>
+
+</section>
+
+
+<section class="menu-grid">
+    {% for item in items %}
+    <div class="menu-card">
+
+        <img src="{{ item.picture }}" alt="{{ item.name }}">
+
+        <div class="menu-info">
+            <h4>{{ item.name }}</h4>
+            <p class="description">{{ item.description }}</p>
+
+            <div class="menu-footer">
+                <span class="price">₹{{ item.price }}</span>
+            {% if item.vegeterian %}
+                <span class="tag veg">🟢 Veg</span>
+            {% else %}
+                <span class="tag nonveg">🔴 Non-Veg</span>
+            {% endif %}
+
+            </div>
+
+            <a href="{% url 'add_to_cart' item.id %}" class="add-btn">
+                Add to Cart
+            </a>
+        </div>
+
+    </div>
+    {% endfor %} 
+</section>
+</body>
+</html>

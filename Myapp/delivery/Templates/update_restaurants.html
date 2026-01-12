@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Restaurant</title>
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+
+{% include 'admin_navbar.html' %}
+
+<div class="admin-page admin-form-page">
+    <div class="admin-card">
+
+        <h2 class="admin-title">Update Restaurant</h2>
+
+        <form action="{% url 'update_restaurant' restaurant.id %}" method="post">
+            {% csrf_token %}
+
+            <div class="admin-form-group">
+                <label>Restaurant Name</label>
+                <input type="text" name="name" value="{{ restaurant.name }}" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Picture URL</label>
+                <input type="text" name="picture" value="{{ restaurant.picture }}" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Cuisine</label>
+                <input type="text" name="cuisine" value="{{ restaurant.cuisine }}" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Rating</label>
+                <input type="number" name="rating" min="0" max="5" step="0.1"
+                       value="{{ restaurant.rating }}" required>
+            </div>
+
+            <button type="submit" class="admin-btn-primary">
+                Update Restaurant
+            </button>
+
+        </form>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

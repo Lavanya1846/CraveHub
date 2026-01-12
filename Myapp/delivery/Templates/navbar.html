@@ -1,0 +1,19 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+<header class="top-bar">
+    <div class="brand">
+        <img src="{% static 'images/cravehub-logo.png' %}" alt="CraveHub Logo">
+        <span class="brand-name">CraveHub</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="{% url 'customer_home' %}">Home</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'show_cart' %}">🛒 Cart</a>
+        <a href="{% url 'order_history' %}">Orders</a>
+        <a href="{% url 'profile' %}">👤 Profile</a>
+        <a href="{% url 'logout' %}" class="logout-btn">Logout</a>
+    </nav>
+</header>

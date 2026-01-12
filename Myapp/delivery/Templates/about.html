@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="about-wrapper">
+
+    <div class="about-header">
+        <h2>About CraveHub</h2>
+        <p>A full-stack food ordering web application built using Django.</p>
+    </div>
+
+    <div class="about-cards">
+
+        <!-- Card 1 -->
+        <div class="about-card">
+            <div class="about-icon">🍔</div>
+            <h3>What CraveHub Does</h3>
+            <p>
+                CraveHub allows users to explore restaurants, view menus,
+                add food items to cart, and place orders through a clean,
+                user-friendly interface.
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="about-card">
+            <div class="about-icon">⚙️</div>
+            <h3>Key Features</h3>
+            <ul>
+                <li>Restaurant browsing</li>
+                <li>Menu & cart management</li>
+                <li>User profile handling</li>
+                <li>Role-based access</li>
+                <li>Secure authentication with password hashing</li>
+                <li>Order placement and cart workflow</li>
+            </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="about-card">
+            <div class="about-icon">💻</div>
+            <h3>Technology Stack</h3>
+            <ul>
+                <li>Python & Django (Backend)</li>
+                <li>HTML, CSS & JavaScript (Frontend)</li>
+                <li>SQLite Database</li>
+
+            </ul>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="about-card">
+            <div class="about-icon">🎯</div>
+            <h3>Project Purpose</h3>
+            <p>
+                This project demonstrates full-stack development skills,
+                focusing on clean architecture, reusable components,
+                and real-world application flow.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

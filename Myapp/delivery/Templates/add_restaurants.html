@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Restaurant</title>
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+
+{% include 'admin_navbar.html' %}
+
+<div class="admin-page admin-form-page">
+    <div class="admin-card">
+
+        <h2 class="admin-title">Add New Restaurant</h2>
+
+        <form action="{% url 'add_restaurant' %}" method="post">
+            {% csrf_token %}
+
+            <div class="admin-form-group">
+                <label>Restaurant Name</label>
+                <input type="text" name="name" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Picture URL</label>
+                <input type="text" name="picture" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Cuisine</label>
+                <input type="text" name="cuisine" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Rating</label>
+                <input type="number" name="rating" min="0" max="5" step="0.1" required>
+            </div>
+
+            <button type="submit" class="admin-btn-primary">
+                Add Restaurant
+            </button>
+
+        </form>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

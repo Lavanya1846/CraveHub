@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Menu Item</title>
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+{% include 'admin_navbar.html' %}
+
+<div class="admin-page admin-form-page">
+    <div class="admin-card">
+        <h2 class="admin-title">Update Menu Item</h2>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <div class="admin-form-group">
+                <label>Name</label>
+                <input type="text" name="name" value="{{ item.name }}" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Description</label>
+                <textarea name="description" rows="4" required>{{ item.description }}</textarea>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Price</label>
+                <input type="number" name="price" value="{{ item.price }}" step="0.01" required>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Category</label>
+                <div class="admin-radio-group">
+                    <label>
+                        <input type="radio" name="vegeterian" value="True"
+                               {% if item.vegeterian %}checked{% endif %}>
+                        Veg
+                    </label>
+                    <label>
+                        <input type="radio" name="vegeterian" value="False"
+                               {% if not item.vegeterian %}checked{% endif %}>
+                        Non-Veg
+                    </label>
+                </div>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Image URL</label>
+                <input type="url" name="picture" value="{{ item.picture }}">
+            </div>
+
+            <button type="submit" class="admin-btn-primary">
+                Update Item
+            </button>
+        </form>
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

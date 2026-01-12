@@ -1,0 +1,65 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Restaurants</title>
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+
+{% include 'admin_navbar.html' %}
+
+<div class="admin-page">
+    <div class="admin-table-container">
+
+        <h2 class="admin-table-title">Restaurants List</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Restaurant Name</th>
+                    <th>Picture</th>
+                    <th>Cuisine</th>
+                    <th>Rating</th>
+                    <th>Operations</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for r in restaurantList %}
+                <tr>
+                    <td>{{ r.name }}</td>
+
+                    <td>
+                        <img src="{{ r.picture }}" alt="{{ r.name }}">
+                    </td>
+
+                    <td>{{ r.cuisine }}</td>
+
+                    <td>{{ r.rating }}</td>
+
+                    <td class="admin-actions-cell">
+                        <a href="{% url 'open_update_restaurant' r.id %}" class="admin-link">
+                            Update Info
+                        </a>
+
+                        <a href="{% url 'delete_restaurant' r.id %}" class="admin-link danger">
+                            Delete
+                        </a>
+
+                        <a href="{% url 'open_update_menu' r.id %}" class="admin-link">
+                            Update Menu
+                        </a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

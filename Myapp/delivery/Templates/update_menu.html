@@ -1,0 +1,85 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Menu</title>
+
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+
+    
+    {% include 'admin_navbar.html' %}
+
+    
+    <div class="admin-page">
+        <div class="admin-table-container">
+
+            
+            <div class="admin-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+                <h2 class="admin-table-title">Menu Items</h2>
+
+                <a href="{% url 'open_add_menu_item' restaurant.id %}"
+                   class="admin-submit-btn"
+                   style="width:auto; padding:10px 16px;">
+                    Add Menu Item
+                </a>
+            </div>
+
+            
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Picture</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for item in itemList %}
+                    <tr>
+                        <td>{{ item.name }}</td>
+
+                        <td>
+                            <img src="{{ item.picture }}" alt="{{ item.name }}">
+                        </td>
+
+                        <td>{{ item.description }}</td>
+
+                        <td>₹{{ item.price }}</td>
+
+                        <td>
+                            {{ item.vegeterian|yesno:"Veg,Non-Veg" }}
+                        </td>
+
+                        <td class="admin-actions-cell">
+                            <a href="{% url 'update_item' item.id %}" class="admin-link">
+                                Update
+                            </a>
+                            <a href="{% url 'delete_item' item.id %}" class="admin-link danger">
+                                Delete
+                            </a>
+                        </td>
+                    </tr>
+
+                    {% empty %}
+                    <tr>
+                        <td colspan="6" style="text-align:center;">
+                            No menu items added yet.
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+{% include "toast.html" %}
+</body>
+</html>

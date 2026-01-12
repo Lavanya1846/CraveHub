@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign Up | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+
+<div class="signup-bg"></div>
+
+
+<div class="signup-container">
+    <div class="signup-card">
+
+        <h2>Create an account</h2>
+        <p class="signup-subtext">
+            Join CraveHub and get delicious food delivered to your door
+        </p>
+
+        <form action="{% url 'signup' %}" method="post">
+            {% csrf_token %}
+
+            <label>Username</label>
+            <input type="text" name="username" required>
+
+            <label>Password</label>
+            <input type="password" name="password" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Mobile</label>
+            <input type="text" name="mobile" required>
+
+            <p class="info-text">
+                ℹ️ Username and email can not be modified once the account is created.
+            </p>
+
+            <button type="submit">Create Account</button>
+        </form>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

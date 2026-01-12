@@ -1,0 +1,1432 @@
+/*----------------------------------------------WELCOME PAGE----------------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Full hero background */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("images/welcome-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+/* Left soft panel */
+.hero-panel {
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.9),
+        rgba(255, 255, 255, 0.7),
+        rgba(255, 255, 255, 0)
+    );
+
+    padding: 90px 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Heading */
+.hero-panel h1 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.hero-panel h1 span {
+    color: #ff7a18;
+    font-weight: 700;
+}
+
+/* Subtitle */
+.tagline {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 28px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 22px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 28px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Sign Up */
+.btn.primary {
+    background-color: #ff7a18;
+    color: white;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+}
+
+/* Sign In */
+.btn.secondary {
+    border: 2px solid #ff7a18;
+    color: #ff7a18;
+    background-color: rgba(255, 255, 255, 0.808);
+}
+
+.btn {
+    transition: all 0.25s ease;
+}
+
+/* Hover for Sign Up */
+.btn.primary:hover {
+    background-color: #ffffff !important;
+    color: #e96f12 !important;
+    border-color: #e96f12 !important;
+    transform: translateY(-2px);
+}
+
+
+/* Hover for Sign In */
+.btn.secondary:hover {
+    background-color: #ff7a18;
+    color: white;
+    transform: translateY(-2px);
+    border: 2px solid white;
+}
+
+
+
+/*-------------------------------------------------SIGNUP PAGE-------------------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- BACKGROUND ---------- */
+.signup-bg {
+    position: fixed;
+    inset: 0;
+    background-image: url("images/welcome-bg.png");
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px);
+    transform: scale(1.1);
+    z-index: -1;
+}
+
+/* ---------- PAGE LAYOUT ---------- */
+.signup-container {
+    min-height: 100vh;                 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* ---------- WHITE CARD---------- */
+.signup-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 440px;                  
+    padding: 32px 34px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- TITLE ---------- */
+.signup-card h2 {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 8px;
+    
+}
+
+/* ---------- SUBTITLE ---------- */
+.signup-subtext {
+    font-size: 15px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 26px;
+    font-style: italic;
+}
+
+/* ---------- LABELS ---------- */
+.signup-card label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* ---------- INPUTS ---------- */
+.signup-card input {
+    width: 100%;
+    padding: 8px 16px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.signup-card input:focus {
+    outline: none;
+    border-color: #ff7a18;
+    box-shadow: 0 0 0 3px rgba(255, 122, 24, 0.15);
+}
+
+/* ---------- INFO TEXT ---------- */
+.info-text {
+    font-size: 13px;
+    color: #777;
+    margin-top: 18px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* ---------- BUTTON ---------- */
+.signup-card button {
+    margin-top: 28px;
+    width: 100%;
+    padding: 14px;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background-color: #ff7a18;
+    color: white;
+}
+
+.signup-card button:hover {
+    background-color: #e66a10;
+}
+
+
+/*-----------------------------------------------------SIGNIN PAGE-------------------------------------------------*/
+
+/* Wrapper */
+.signin-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.signin-card {
+    background: #fff;
+    width: 100%;
+    max-width: 360px;         
+    padding: 22px 26px;        
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Title */
+.signin-card h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+/* Subtitle */
+.signin-subtext {
+    text-align: center;
+    font-size: 14px;
+    color: #ff7a18;
+    margin-bottom: 14px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Labels */
+.signin-card label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* Inputs */
+.signin-card input {
+    width: 100%;
+    padding: 8px 10px;         
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+}
+
+.signin-card input:focus {
+    outline: none;
+    border-color: #ff7a18;
+}
+
+/* Password wrapper */
+.password-field {
+    position: relative;
+}
+
+/* Eye icon */
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 16px;
+    color: #666;
+}
+
+/* Button */
+.signin-card button {
+    margin-top: 16px;        
+    width: 100%;
+    padding: 11px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #ff7a18;
+    color: white;
+}
+
+.signin-card button:hover {
+    background-color: #e66a10;
+}
+
+/* Signup link */
+.signup-link {
+    margin-top: 12px;
+    font-size: 13px;
+    text-align: center;
+    color: #555;
+}
+
+.signup-link a {
+    color: #ff7a18;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* ------------------------------------------NAVBAR---------------------------------------------- ---------- */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    background: linear-gradient(90deg, #ff7043, #ff5722);
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Brand */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand img {
+    height: 40px;
+    width: 40px;
+    border-radius: 60%;
+    object-fit: cover;
+    background-color: #ffffff;
+    padding: 0.5px;
+}
+
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 999px;
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+
+.nav-links a:hover {
+    background-color: #ffffff;
+    color: #ff5722;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+}
+
+/*Active page */
+.nav-links a.active {
+    background-color: #ffffff;
+    color: #ff5722;
+}
+
+
+
+/*----------------------------------------------------- ABOUT PAGE------------------------------------------------*/
+.about-wrapper {
+    max-width: 1100px;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-header h2 {
+    font-size: 30px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.about-header p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Card grid */
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+/* Individual card */
+.about-card {
+    background-color: #ffffff;
+    padding: 26px;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Icon styling */
+.about-icon {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+/* Text & list */
+.about-card p,
+.about-card li {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.about-card ul {
+    padding-left: 18px;
+}
+
+/*----------------------------------------------------- CUSTOMER HOME PAGE------------------------------------------------*/
+body {
+    background-color: #fff7f2;
+}
+
+/* Header section */
+.customer-header {
+    max-width: 1200px;
+    margin: 40px auto 20px;
+    padding: 0 20px;
+}
+
+.customer-header h2 {
+    font-size: 26px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.customer-header .subtitle {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    max-width: 420px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.search-bar input:focus {
+    border-color: #ff5722;
+}
+
+.search-bar button {
+    padding: 10px 16px;
+    background-color: #ff5722;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.search-bar button:hover {
+    background-color: #e64a19;
+}
+
+/* Restaurant Section */
+.restaurant-section {
+    max-width: 900px;
+    margin: 20px auto 40px;
+    padding: 0 16px;
+}
+
+/* Grid */
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+/* Card */
+.restaurant-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Image */
+.restaurant-image img {
+    width: 100%;
+    height: 110px;
+    object-fit: contain;
+    background-color: #f9f9f9;
+}
+
+.restaurant-info {
+    padding: 12px;
+}
+
+.restaurant-info h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #222;
+}
+
+.restaurant-info .cuisine {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.rating {
+    font-size: 14px;
+    color: #ff9800;
+    margin-bottom: 12px;
+}
+
+/* Button */
+.menu-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #ff5722;
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.menu-btn:hover {
+    background-color: #e64a19;
+}
+
+/*-------------------------------------------------CUSTOMER MENU---------------------------------------------*/
+
+.menu-header {
+    max-width: 1200px;
+    margin: 40px auto 20px;
+    padding: 0 16px;
+}
+
+.restaurant-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.restaurant-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 3px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.restaurant-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #e64a19;
+}
+
+.menu-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 12px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+/* Search */
+.menu-filters input[type="text"] {
+    flex: 0 0 300px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Radio buttons */
+.menu-filters label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+/* Sort dropdown */
+.menu-filters select {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Apply button */
+.menu-filters button {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background-color: #ff5722;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    margin-left: 30px;
+}
+
+
+/* Grid */
+.menu-grid {
+    max-width: 1200px;
+    margin: 30px auto 60px;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Cards */
+.menu-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    overflow: hidden;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    background-color: #fafafa;
+}
+
+.menu-info {
+    padding: 12px;
+}
+
+.menu-info h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.description {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.menu-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: 600;
+    color: #333;
+}
+
+.tag {
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 999px;
+}
+
+.tag.veg {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.tag.nonveg {
+    background: #fdecea;
+    color: #c62828;
+}
+
+.add-btn {
+    display: block;
+    text-align: center;
+    padding: 8px;
+    background-color: #ff5722;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.add-btn:hover {
+    background-color: #ffffff;
+    color: #ff5722;
+    border: 2px solid #ff5722;
+    transition: all 0.3s ease;
+
+}
+
+
+/*-----------------------------------------------CART PAGE----------------------------------------------------- */
+
+.cart-container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+/* Cart item image */
+.cart-item-img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Table */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.cart-table th {
+    text-align: left;
+    padding: 14px;
+    background-color: #fff3ec;
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cart-table td {
+    padding: 14px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+    font-size: 15px;
+}
+
+/* Quantity controls */
+.qty-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-btn {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #ff5722;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s ease;
+}
+
+.qty-btn:hover {
+    background-color: #e64a19;
+}
+
+.qty-number {
+    font-weight: 600;
+    min-width: 18px;
+    text-align: center;
+}
+
+/* Remove */
+.remove-link {
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.remove-link:hover {
+    text-decoration: underline;
+}
+
+/* Summary */
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.total-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+/* Checkout */
+.checkout-btn {
+    padding: 12px 28px;
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #e64a19;
+    transform: translateY(-2px);
+}
+
+
+/*-----------------------------------------------CHECK OUT PAGE---------------------------------------------------*/
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff7f2;
+}
+
+/* Wrapper */
+.checkout-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Card */
+.checkout-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.checkout-card h1 {
+    margin-bottom: 6px;
+    font-size: 28px;
+    color: #222;
+}
+
+
+/* Error */
+.error-text {
+    color: red;
+    font-size: 15px;
+}
+
+/* Table */
+.checkout-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.checkout-table thead {
+    background-color: #fff0e8;
+}
+
+.checkout-table th,
+.checkout-table td {
+    padding: 14px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.checkout-table th {
+    font-weight: 600;
+    color: #333;
+}
+
+.checkout-table tbody tr {
+    border-bottom: 1px solid #eee;
+}
+
+.checkout-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Footer */
+.checkout-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Total */
+.total-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+/* Button */
+.pay-btn {
+    padding: 14px 36px;
+    background-color: #ff5722;
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pay-btn:hover {
+    background-color: #e64a19;
+}
+
+
+/*---------------------------------------------------Orders page----------------------------------------------------*/
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff7f2;
+}
+
+/* Wrapper */
+.order-wrapper {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+/* Card */
+.order-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Success Icon */
+.success-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 16px;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    font-size: 36px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Headings */
+.order-card h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.order-msg {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Section */
+.section {
+    text-align: left;
+    margin-bottom: 24px;
+}
+
+.section h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.address {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Info box */
+.info-box {
+    background-color: #fff0e8;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.btn.primary {
+    background-color: #ff5722;
+    color: #ffffff;
+}
+
+.btn.primary:hover {
+    background-color: #e64a19;
+}
+
+.btn.secondary {
+    background-color: #ffffff;
+    color: #ff5722;
+    border: 2px solid #ff5722;
+}
+
+.btn.secondary:hover {
+    background-color: #ff5722;
+    color: #ffffff;
+}
+
+
+
+/*------------------------------------------------Profile Page----------------------------------------------------*/
+.profile-container {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px 30px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+}
+
+.profile-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    color: #222;
+    text-align: center;
+}
+
+/* Profile rows */
+.profile-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 15px;
+}
+
+.profile-row span {
+    color: #666;
+}
+
+.profile-row strong {
+    color: #222;
+    font-weight: 500;
+    text-align: right;
+    max-width: 60%;
+}
+
+/* Actions */
+.profile-actions {
+    margin-top: 26px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Edit Profile */
+.edit-btn {
+    background-color: #ff5722;
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.edit-btn:hover {
+    background-color: #e64a19;
+}
+
+/* Logout */
+.logout-btn {
+    background-color: #f5f5f5;
+    color: #444;
+    padding: 10px 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #ddd;
+}
+
+.logout-btn:hover {
+    background-color: #ffeaea;
+    color: #c62828;
+    border-color: #c62828;
+}
+
+
+/*------------------------------------------LOGOUT PAGE---------------------------------------------------------- */
+
+.logout-container {
+    height: 100vh;          
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    padding: 20px;
+}
+
+
+
+.logout-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 32px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.logout-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.logout-subtext {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 26px;
+}
+
+/* Buttons layout */
+.logout-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logout button */
+.logout-btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background-color: #ff5722;
+    color: #ffffff;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.logout-btn:hover {
+    background-color: #e64a19;
+}
+
+/* Cancel link */
+.cancel-btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    color: #444;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #eeeeee;
+}
+
+/*------------------------------------------EDIT PROFILE PAGE------------------------------------------------------ */
+.edit-profile-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fdf6f0;
+}
+
+.edit-profile-card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 32px 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.edit-profile-title {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #222;
+}
+
+/* form groups */
+.edit-form-group {
+    margin-bottom: 18px;
+}
+
+.edit-form-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.edit-form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.edit-form-group input:focus {
+    border-color: #4CAF50;
+}
+
+/* readonly fields */
+.edit-readonly {
+    padding: 12px 14px;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    color: #333;
+    font-size: 14px;
+}
+
+/* buttons */
+.edit-btn-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.edit-save-btn {
+    flex: 1;
+    padding: 12px;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.edit-save-btn:hover {
+    background-color: #43a047;
+}
+
+.edit-cancel-btn {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    background-color: #e0e0e0;
+    color: #333;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+}
+
+.edit-cancel-btn:hover {
+    background-color: #d5d5d5;
+}
+
+
+/*----------------------------------Order History Page----------------------------------------------------- */
+
+.order-history {
+    width: 75%;
+    margin: 40px auto;
+}
+
+.order-history h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* Order Card */
+.order-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* Order Header */
+.order-card h4 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+/* Order Info */
+.order-card p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: #555;
+}
+
+.order-date {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Item List */
+.order-card ul {
+    margin-top: 12px;
+    padding-left: 18px;
+}
+
+.order-card ul li {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+/* Empty Orders */
+.order-history p {
+    font-size: 16px;
+    color: #666;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order History</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+
+<div class="order-history">
+    <h2>My Orders</h2>
+
+    {% if orders %}
+        {% for order in orders %}
+            <div class="order-card">
+                <h4>Order #{{ order.id }}</h4>
+                <p class="order-date">Date: {{ order.created_at }}</p>
+                <p>Total: ₹{{ order.total_price }}</p>
+
+                <ul>
+                    {% for item in order.items.all %}
+                        <li>{{ item.item_name }} × {{ item.quantity }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No orders yet.</p>
+    {% endif %}
+</div>
+{% include 'toast.html' %}
+</body>
+</html>
+
+
+

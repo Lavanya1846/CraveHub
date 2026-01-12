@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Cart | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+{% include 'navbar.html' %}
+
+<div class="cart-container">
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Image</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% for c in cart_items %}
+            <tr>
+                <td>{{ c.item.name }}</td>
+
+                <td>
+                    <img src="{{ c.item.picture }}"
+                         alt="{{ c.item.name }}"
+                         class="cart-item-img">
+                </td>
+
+                <td>₹{{ c.item.price }}</td>
+
+                <td>
+                    <div class="qty-control">
+                        <a href="{% url 'decrease_qty' c.id %}" class="qty-btn">−</a>
+                        <span class="qty-number">{{ c.quantity }}</span>
+                        <a href="{% url 'increase_qty' c.id %}" class="qty-btn">+</a>
+                    </div>
+                </td>
+
+                <td>
+                    <a href="{% url 'remove_from_cart' c.id %}" class="remove-link">
+                        🗑 Remove
+                    </a>
+                </td>
+            </tr>
+        {% empty %}
+            <tr>
+                <td colspan="5" style="text-align:center; padding:20px;">
+                    Your cart is empty 🛒
+                </td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="cart-summary">
+        <div class="total-price">
+            Total: ₹{{ total_price }}
+        </div>
+
+        <form action="{% url 'checkout' username %}">
+            <button type="submit" class="checkout-btn">
+                CHECK OUT
+            </button>
+        </form>
+    </div>
+
+</div>
+{% include "toast.html" %}
+</body>
+</html>

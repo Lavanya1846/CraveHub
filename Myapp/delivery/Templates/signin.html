@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sign In | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="signin-wrapper">
+    <div class="signin-card">
+
+        <h3>Sign In</h3>
+        <p class="signin-subtext">Welcome Back To CraveHub</p>
+
+      <form action="{% url 'signin' %}" method="post">
+    {% csrf_token %}
+
+    <label>Username</label>
+    <input type="text" name="username" required>
+
+    <label>Password</label>
+    <div class="password-field">
+        <input type="password" name="password" id="password">
+        <span class="toggle-password" onclick="togglePassword()">👁</span>
+    </div>
+
+    <button type="submit">Sign In</button>
+
+    <p class="signup-link">
+        Don’t have an account?
+        <a href="open_signup">Sign up</a>
+    </p>
+</form>
+    </div>
+</div>
+
+<script>
+function togglePassword() {
+    const pwd = document.getElementById("password");
+    pwd.type = pwd.type === "password" ? "text" : "password";
+}
+</script>
+{% include "toast.html" %}
+</body>
+</html>

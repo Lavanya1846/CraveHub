@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Logout | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="logout-container">
+    <div class="logout-card">
+
+        <h2 class="logout-title">Are you sure you want to logout?</h2>
+        <p class="logout-subtext">
+            You will be signed out from your account.
+        </p>
+
+        <div class="logout-actions">
+            <form method="post">
+                {% csrf_token %}
+                <button type="submit" class="logout-btn">Yes, Logout</button>
+            </form>
+
+            <a href="{% url 'profile' %}" class="cancel-btn">Cancel</a>
+        </div>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>

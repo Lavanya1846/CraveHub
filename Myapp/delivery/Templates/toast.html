@@ -1,0 +1,38 @@
+<!-- TOASTR CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+
+<!-- JQUERY -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<!-- TOASTR JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+<script>
+    toastr.options = {
+        "closeButton": true,
+        "progressBar": true,
+        "positionClass": "toast-top-right",
+        "timeOut": "3000",
+        "extendedTimeOut": "1000",
+        "showDuration": "300",
+        "hideDuration": "300",
+        "showMethod": "fadeIn",
+        "hideMethod": "fadeOut"
+    };
+</script>
+
+{% if messages %}
+<script>
+    {% for message in messages %}
+        {% if message.tags == 'success' %}
+            toastr.success("{{ message|escapejs }}");
+        {% elif message.tags == 'error' %}
+            toastr.error("{{ message|escapejs }}");
+        {% elif message.tags == 'warning' %}
+            toastr.warning("{{ message|escapejs }}");
+        {% else %}
+            toastr.info("{{ message|escapejs }}");
+        {% endif %}
+    {% endfor %}
+</script>
+{% endif %}

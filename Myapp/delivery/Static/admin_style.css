@@ -1,0 +1,258 @@
+/*------------------------------------------------ADMIN-----------------------------------------------------*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+/*--------------------------------------------ADMIN PAGE LAYOUT------------------------------------------------*/
+.admin-page {
+    min-height: 100vh;
+    padding: 30px 15px;
+    background: #f4f6f8;
+}
+
+/*--------------------------------------------ADMIN HOME-------------------------------------------- */
+.admin-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+
+    margin: 30px auto; 
+}
+
+
+.admin-title {
+    font-size: 26px;
+    margin-bottom: 30px;
+    color: #222;
+    text-align: center;
+    font-weight: 700;
+}
+
+.admin-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.admin-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-btn {
+    display: block;
+    padding: 14px;
+    background-color: #1976d2;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.admin-btn:hover {
+    background-color: #125ea6;
+}
+.admin-home-card {
+    max-width: 520px;
+}
+
+.admin-home-actions {
+    display: grid;
+    justify-items: center;   
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.admin-home-actions .admin-btn {
+    width: 320px;          
+    text-align: center;
+}
+
+/*--------------------------------------------ADMIN NAVBAR--------------------------------------------*/
+.admin-navbar {
+    background-color: #1976d2;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-logo {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.admin-nav-right {
+    display: flex;
+    gap: 12px;
+}
+
+.admin-nav-right a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+.admin-nav-right a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.logout-btn {
+    background-color: #d32f2f;
+}
+
+.logout-btn:hover {
+    background-color: #b71c1c;
+}
+
+/*--------------------------------------------ADMIN FORMS--------------------------------------------*/
+.admin-card {
+    width: 100%;
+    max-width: 480px; 
+    margin: 0 auto;     
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+.admin-form-group {
+    margin-bottom: 22px;
+}
+
+.admin-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.admin-form-group input,
+.admin-form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.admin-form-group input:focus,
+.admin-form-group textarea:focus {
+    border-color: #1e73d8;
+    box-shadow: 0 0 0 3px rgba(30, 115, 216, 0.15);
+}
+
+.admin-radio-group {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 8px;
+}
+
+
+/* --------------------------------------------ADMIN BUTTONS--------------------------------------------*/
+.admin-btn-primary {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #1e73d8, #1558b0);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.admin-submit-btn {
+    background-color: #1976d2;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/*--------------------------------------------ADMIN TABLES--------------------------------------------*/
+.admin-table-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;     
+}
+
+
+.admin-table-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.admin-table th {
+    background-color: #f4f6f8;
+}
+
+.admin-table img {
+    max-width: 80px;
+    height: auto;
+    display: block;
+}
+.admin-actions-cell {
+    white-space: nowrap;
+}
+.admin-actions-cell a {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.admin-link {
+    text-decoration: none;
+    font-weight: 600;
+    color: #1976d2;
+}
+
+.admin-link:hover {
+    text-decoration: underline;
+}
+.admin-link.danger {
+    color: #d32f2f;
+}

@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Home</title>
+    <link rel="stylesheet" href="{% static 'admin_style.css' %}">
+</head>
+<body>
+
+{% include 'admin_navbar.html' %}
+<div class="admin-container admin-home-card">
+    <h2 class="admin-title">Welcome Admin</h2>
+    <p class="admin-subtitle">
+        Manage restaurants and menus from here
+    </p>
+
+    <div class="admin-home-actions">
+        <a href="{% url 'open_add_restaurant' %}" class="admin-btn">
+            ➕ Add Restaurant
+        </a>
+        <a href="{% url 'open_show_restaurant' %}" class="admin-btn secondary">
+            📋 Show Restaurants
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

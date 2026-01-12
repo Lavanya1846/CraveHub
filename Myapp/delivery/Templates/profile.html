@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile | CraveHub</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    {% if is_admin %}
+        {% include 'admin_navbar.html' %}
+    {% else %}
+        {% include 'navbar.html' %}
+    {% endif %}
+
+
+<div class="profile-container">
+    <div class="profile-card">
+
+        <h2 class="profile-title">My Profile</h2>
+
+        <div class="profile-row">
+            <span>Username</span>
+            <strong>{{ user.username }}</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>Mobile</span>
+            <strong>{{ user.mobile }}</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>Address</span>
+            <strong>{{ user.address }}</strong>
+        </div>
+
+        <div class="profile-row">
+            <span>Email</span>
+            <strong>{{ user.email }}</strong>
+        </div>
+
+        <div class="profile-actions">
+            <a href="{% url 'edit_profile' %}" class="edit-btn">Edit Profile</a>
+        </div>
+
+    </div>
+</div>
+{% include "toast.html" %}
+</body>
+</html>
